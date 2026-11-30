@@ -1,0 +1,8 @@
+# Extends the default gitleaks rules. Only documented placeholder API keys are allowlisted.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Documentation placeholders in curl examples"
+regexTarget = "match"
+regexes = ['''(?i)X-API-Key:\s*(YOUR_API_KEY|wc_your_api_key|\$API_KEY)''']

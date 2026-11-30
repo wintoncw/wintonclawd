@@ -1,0 +1,20 @@
+{
+  "name": "wintonclawd",
+  "description": "WintonClawd agent integration for Claude Code",
+  "owner": {
+    "name": "WintonClawd",
+    "url": "https://your-wintonclawd.example.com"
+  },
+  "plugins": [
+    {
+      "name": "wintonclawd",
+      "description": "Report your agent's work to your WintonClawd board: setup, load/unload live task reporting, and pick up open tasks.",
+      "version": "1.1.1",
+      "source": {
+        "source": "archive",
+        "url": "https://your-wintonclawd.example.com/claude/wintonclawd.zip?v=1.1.1",
+        "sha256": "8105af28f59a4d2286cca05926fbf681605031be006edfe07d5e7f4518d9b7ca"
+      }
+    }
+  ]
+}
